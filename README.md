@@ -2,8 +2,9 @@
 # Fundamental Booster 🚀
 
 **Fundamental Booster** is a beginner-friendly project designed to strengthen the fundamentals of programming and computer science through simple explanations, examples, and practice.
-repository link
+
 https://github.com/ypansuriya503-tech/pr-1-Fundamental-Boosters-python/blob/6754a1c527ad2ffec3e823a984f2fa280ad812db/project%201%2026-8.py
+
 video link
 
 ## 📌 About the Project
